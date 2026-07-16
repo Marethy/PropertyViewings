@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/source/">
+    <Project Path="source/PropertyViewings.API/PropertyViewings.API.csproj" />
+    <Project Path="source/PropertyViewings.Application/PropertyViewings.Application.csproj" Id="aaf51fa1-226d-41be-b2a5-878fa8607e2e" />
+    <Project Path="source/PropertyViewings.Domain/PropertyViewings.Domain.csproj" Id="f1227ade-b759-4d4e-88d2-554bbbf86e24" />
+    <Project Path="source/PropertyViewings.Infrastructure/PropertyViewings.Infrastructure.csproj" Id="fc938944-4286-4ddb-aa22-04b8f2f6daa8" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="test/PropertyViewings.UnitTest/PropertyViewings.UnitTest.csproj" />
+  </Folder>
+</Solution>
